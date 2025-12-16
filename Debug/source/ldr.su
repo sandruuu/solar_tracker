@@ -1,0 +1,8 @@
+C:\Users\user\Documents\MCUXpressoIDE_25.6.136\workspace\MKL25Z4_project_sun_tracker\CMSIS/core_cm0plus.h:745:22:NVIC_EnableIRQ	16	static
+C:\Users\user\Documents\MCUXpressoIDE_25.6.136\workspace\MKL25Z4_project_sun_tracker\drivers/fsl_common.h:212:20:EnableIRQ	16	static
+C:\Users\user\Documents\MCUXpressoIDE_25.6.136\workspace\MKL25Z4_project_sun_tracker\drivers/fsl_adc16.h:500:24:ADC16_GetChannelConversionValue	16	static
+../source/ldr.c:41:6:ADC0_IRQHandler	16	static
+../source/ldr.c:63:6:ADC_LDR_Init	40	static
+../source/ldr.c:88:6:ADC_LDR_DataReady	8	static
+../source/ldr.c:93:10:ADC_LDR_GetValue	16	static
+../source/ldr.c:99:7:ADC_LDR_GetVoltage	16	static
