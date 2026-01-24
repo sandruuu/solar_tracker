@@ -20,6 +20,7 @@ source/MKL25Z4_project_sun_tracker.o source/MKL25Z4_project_sun_tracker.d: \
  C:\Users\user\Documents\MCUXpressoIDE_25.6.136\workspace\MKL25Z4_project_sun_tracker\drivers/fsl_tpm.h \
  ../source/ldr.h \
  C:\Users\user\Documents\MCUXpressoIDE_25.6.136\workspace\MKL25Z4_project_sun_tracker\drivers/fsl_adc16.h \
+ ../source/systick.h \
  C:\Users\user\Documents\MCUXpressoIDE_25.6.136\workspace\MKL25Z4_project_sun_tracker\board/clock_config.h \
  C:\Users\user\Documents\MCUXpressoIDE_25.6.136\workspace\MKL25Z4_project_sun_tracker\drivers/fsl_uart.h
 C:\Users\user\Documents\MCUXpressoIDE_25.6.136\workspace\MKL25Z4_project_sun_tracker\board/board.h:
@@ -42,5 +43,6 @@ C:\Users\user\Documents\MCUXpressoIDE_25.6.136\workspace\MKL25Z4_project_sun_tra
 C:\Users\user\Documents\MCUXpressoIDE_25.6.136\workspace\MKL25Z4_project_sun_tracker\drivers/fsl_tpm.h:
 ../source/ldr.h:
 C:\Users\user\Documents\MCUXpressoIDE_25.6.136\workspace\MKL25Z4_project_sun_tracker\drivers/fsl_adc16.h:
+../source/systick.h:
 C:\Users\user\Documents\MCUXpressoIDE_25.6.136\workspace\MKL25Z4_project_sun_tracker\board/clock_config.h:
 C:\Users\user\Documents\MCUXpressoIDE_25.6.136\workspace\MKL25Z4_project_sun_tracker\drivers/fsl_uart.h:

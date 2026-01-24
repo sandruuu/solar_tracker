@@ -8,21 +8,24 @@ C_SRCS += \
 ../source/ldr.c \
 ../source/mtb.c \
 ../source/semihost_hardfault.c \
-../source/servo.c 
+../source/servo.c \
+../source/systick.c 
 
 C_DEPS += \
 ./source/MKL25Z4_project_sun_tracker.d \
 ./source/ldr.d \
 ./source/mtb.d \
 ./source/semihost_hardfault.d \
-./source/servo.d 
+./source/servo.d \
+./source/systick.d 
 
 OBJS += \
 ./source/MKL25Z4_project_sun_tracker.o \
 ./source/ldr.o \
 ./source/mtb.o \
 ./source/semihost_hardfault.o \
-./source/servo.o 
+./source/servo.o \
+./source/systick.o 
 
 
 # Each subdirectory must supply rules for building sources it contributes
@@ -37,7 +40,7 @@ source/%.o: ../source/%.c source/subdir.mk
 clean: clean-source
 
 clean-source:
-	-$(RM) ./source/MKL25Z4_project_sun_tracker.d ./source/MKL25Z4_project_sun_tracker.o ./source/ldr.d ./source/ldr.o ./source/mtb.d ./source/mtb.o ./source/semihost_hardfault.d ./source/semihost_hardfault.o ./source/servo.d ./source/servo.o
+	-$(RM) ./source/MKL25Z4_project_sun_tracker.d ./source/MKL25Z4_project_sun_tracker.o ./source/ldr.d ./source/ldr.o ./source/mtb.d ./source/mtb.o ./source/semihost_hardfault.d ./source/semihost_hardfault.o ./source/servo.d ./source/servo.o ./source/systick.d ./source/systick.o
 
 .PHONY: clean-source
 

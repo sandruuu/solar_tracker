@@ -44,17 +44,20 @@ void ADC0_IRQHandler(void)
         ADC16_GetChannelConversionValue(ADC_BASE, ADC_CHANNEL_GROUP);
 
     g_currentChannel++;
+
     if (g_currentChannel >= ADC_LDR_COUNT)
     {
         g_currentChannel = 0U;
         g_dataReady = true;
     }
+    else
+    {
+		adc16_channel_config_t channelConfig = {0};
+		channelConfig.channelNumber = s_adcChannels[g_currentChannel];
+		channelConfig.enableInterruptOnConversionCompleted = true;
 
-    adc16_channel_config_t channelConfig = {0};
-    channelConfig.channelNumber = s_adcChannels[g_currentChannel];
-    channelConfig.enableInterruptOnConversionCompleted = true;
-
-    ADC16_SetChannelConfig(ADC_BASE, ADC_CHANNEL_GROUP, &channelConfig);
+		ADC16_SetChannelConfig(ADC_BASE, ADC_CHANNEL_GROUP, &channelConfig);
+    }
 }
 
 /*******************************************************************************
@@ -63,7 +66,7 @@ void ADC0_IRQHandler(void)
 void ADC_LDR_Init(void)
 {
     adc16_config_t adcConfig;
-    adc16_channel_config_t channelConfig;
+//    adc16_channel_config_t channelConfig;
 
     ADC16_GetDefaultConfig(&adcConfig);
     adcConfig.referenceVoltageSource = kADC16_ReferenceVoltageSourceVref;
@@ -79,9 +82,23 @@ void ADC_LDR_Init(void)
 
     EnableIRQ(ADC_IRQn);
 
+//    channelConfig.channelNumber = s_adcChannels[0];
+//    channelConfig.enableInterruptOnConversionCompleted = true;
+//
+//    ADC16_SetChannelConfig(ADC_BASE, ADC_CHANNEL_GROUP, &channelConfig);
+}
+
+
+void ADC_LDR_StartSequence(void)
+{
+    g_dataReady = false;
+    g_currentChannel = 0;
+
+    adc16_channel_config_t channelConfig = {0};
     channelConfig.channelNumber = s_adcChannels[0];
     channelConfig.enableInterruptOnConversionCompleted = true;
 
+    // Asta declanșează prima întrerupere, care le va declanșa pe restul
     ADC16_SetChannelConfig(ADC_BASE, ADC_CHANNEL_GROUP, &channelConfig);
 }
 
@@ -92,7 +109,6 @@ bool ADC_LDR_DataReady(void)
 
 uint16_t ADC_LDR_GetValue(ldr_channel_t channel)
 {
-    g_dataReady = false;
     return g_adcValues[channel];
 }
 

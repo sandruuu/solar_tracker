@@ -2,7 +2,7 @@
  * ldr.h
  *
  *  Created on: Dec 16, 2025
- *      Author: balaura
+ *      Author: laura
  */
 
 #ifndef LDR_H_
@@ -30,12 +30,10 @@ typedef enum
  * API
  ******************************************************************************/
 void ADC_LDR_Init(void);
+void ADC_LDR_StartSequence(void);
 bool ADC_LDR_DataReady(void);
 uint16_t ADC_LDR_GetValue(ldr_channel_t channel);
 float ADC_LDR_GetVoltage(ldr_channel_t channel);
-
-
-
 
 
 #endif /* LDR_H_ */

@@ -1,3 +1,4 @@
 C:\Users\user\Documents\MCUXpressoIDE_25.6.136\workspace\MKL25Z4_project_sun_tracker\drivers/fsl_tpm.h:579:20:TPM_StartTimer	24	static
-../source/servo.c:19:6:TPM_PWM_Init	64	static
-../source/servo.c:46:6:TPM_PWM_UpdateDuty	16	static
+../source/servo.c:24:6:TPM_PWM_Init	64	static
+../source/servo.c:60:6:TPM_PWM_InitDual	48	static
+../source/servo.c:97:6:TPM_PWM_UpdateDuty	16	static

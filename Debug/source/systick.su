@@ -1,0 +1,5 @@
+../source/systick.c:30:6:SysTick_Handler	8	static
+../source/systick.c:46:6:SysTick_Init	24	static
+../source/systick.c:73:6:SysTick_SampleReady	8	static
+../source/systick.c:78:6:SysTick_ClearSampleFlag	8	static
+../source/systick.c:83:10:SysTick_GetTicks	8	static

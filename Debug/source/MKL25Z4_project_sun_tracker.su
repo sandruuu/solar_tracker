@@ -1,2 +1,5 @@
 C:\Users\user\Documents\MCUXpressoIDE_25.6.136\workspace\MKL25Z4_project_sun_tracker\drivers/fsl_clock.h:614:20:CLOCK_SetTpmClock	16	static
-../source/MKL25Z4_project_sun_tracker.c:32:5:main	24	static
+../source/MKL25Z4_project_sun_tracker.c:78:13:UpdateFilter	24	static
+../source/MKL25Z4_project_sun_tracker.c:96:16:GetFilteredValue	24	static
+../source/MKL25Z4_project_sun_tracker.c:110:13:ProcessSunTracking	128	static
+../source/MKL25Z4_project_sun_tracker.c:245:5:main	16	static
